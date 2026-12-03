@@ -37,8 +37,14 @@ function resolveComboAccountFilter(accountFilters, modelStr) {
   if (!f || typeof f !== "object") return null;
   const groups = Array.isArray(f.groups) ? f.groups.filter(Boolean) : [];
   const connectionIds = Array.isArray(f.connectionIds) ? f.connectionIds.filter(Boolean) : [];
-  if (groups.length === 0 && connectionIds.length === 0) return null;
-  return { groups, connectionIds };
+  if (groups.length === 0 && connectionIds.length === 0) {
+    // An explicitly emptied restriction (its keys all went dead and were
+    // unassigned) BLOCKS the combo for this provider — distinct from an absent
+    // entry, which means "no restriction → all accounts". The `blocked` sentinel
+    // is set by the dead-key unassigner (src/lib/deadKeys.js).
+    return f.blocked ? { groups: [], connectionIds: [], blocked: true } : null;
+  }
+  return { groups, connectionIds, blocked: false };
 }
 
 /**
@@ -254,6 +260,7 @@ async function handleSingleModelChat(body, modelStr, clientRawRequest = null, re
     const credentials = await getProviderCredentials(provider, excludeConnectionIds, model, {
       allowGroups: accountFilter?.groups,
       allowConnectionIds: accountFilter?.connectionIds,
+      allowBlocked: accountFilter?.blocked,
     });
 
     // All accounts unavailable

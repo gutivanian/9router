@@ -108,6 +108,14 @@ export async function getProviderCredentials(provider, excludeConnectionIds = nu
       return null;
     }
 
+    // A combo whose key restriction was emptied because all of its assigned keys
+    // went dead is explicitly blocked for this provider — no account at all
+    // (never silently fall back to "all accounts"). See src/lib/deadKeys.js.
+    if (options?.allowBlocked) {
+      log.warn("AUTH", `${provider} | combo restricted to only-dead keys → no account`);
+      return null;
+    }
+
     // Optional account allow-list (e.g. a combo entry restricted to certain
     // groups / specific connections). A group match pulls in every key in it.
     const allowGroups = Array.isArray(options?.allowGroups) ? options.allowGroups.map((g) => String(g).trim()).filter(Boolean) : [];

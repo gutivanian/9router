@@ -8,6 +8,8 @@ const OPTIONAL_FIELDS = [
   "scope", "projectId", "apiKey", "testStatus",
   "lastTested", "lastError", "lastErrorAt", "lastSuccessAt", "rateLimitedUntil", "expiresIn", "errorCode",
   "consecutiveUseCount", "idToken", "lastRefreshAt",
+  "deadAt", // ISO timestamp set when a key is marked dead (failed health test); also forces isActive=0. See src/lib/deadKeys.js
+
   "rateLimits", // per-model { rpm, rpd, tpm, tpd } overrides; rateLimitState is internal-only, set via bumpRateLimitCounters
 ];
 

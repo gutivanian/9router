@@ -599,7 +599,9 @@ function ProviderKeysField({ provider, connections, draft, onToggle, onSetAll, c
   const [usageN, setUsageN] = useState("0");
   const [usageSort, setUsageSort] = useState("none"); // none | asc | desc
 
-  const conns = connections.filter((c) => c.provider === provider);
+  // Dead keys (failed health test) are not assignable — hide them from the picker
+  // entirely. A group whose members are all dead therefore disappears here too.
+  const conns = connections.filter((c) => c.provider === provider && !c.deadAt);
   const groups = [...new Set(conns.map((c) => (c.group || "").trim()).filter(Boolean))].sort();
   const hasUngrouped = conns.some((c) => !(c.group || "").trim());
   const d = draft || { groups: new Set(), connectionIds: new Set() };
