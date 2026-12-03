@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/profile/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/467e086770e3691bd42d7a1040567be8a2aac25ce2669e981ff70d26dac11996/$/dashboard/profile",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/profile/page"
+    },
+    "isFallback": false
   }
 }

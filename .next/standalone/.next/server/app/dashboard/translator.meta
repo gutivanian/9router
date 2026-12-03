@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/translator/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/af65ddca60bb66d2b69b7a8fa842707b2138654817bb8c56f2dbb30e8b5bd282/$/dashboard/translator",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/translator/page"
+    },
+    "isFallback": false
   }
 }

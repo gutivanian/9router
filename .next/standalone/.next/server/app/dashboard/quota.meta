@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/quota/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/cd94755b93222e42a65ea224181a1d4934799447c20dc39cf68e8af0bca849d8/$/dashboard/quota",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/quota/page"
+    },
+    "isFallback": false
   }
 }

@@ -31,6 +31,7 @@
   "/api/cli-tools/openclaw-settings/route": "app/api/cli-tools/openclaw-settings/route.js",
   "/api/cli-tools/opencode-settings/route": "app/api/cli-tools/opencode-settings/route.js",
   "/api/combos/[id]/route": "app/api/combos/[id]/route.js",
+  "/api/connections/dead/route": "app/api/connections/dead/route.js",
   "/api/health/route": "app/api/health/route.js",
   "/api/init/route": "app/api/init/route.js",
   "/api/keys/[id]/route": "app/api/keys/[id]/route.js",
@@ -183,7 +184,7 @@
   "/(dashboard)/dashboard/usage/page": "app/(dashboard)/dashboard/usage/page.js",
   "/(dashboard)/dashboard/console-log/page": "app/(dashboard)/dashboard/console-log/page.js",
   "/(dashboard)/dashboard/profile/page": "app/(dashboard)/dashboard/profile/page.js",
-  "/(dashboard)/dashboard/providers/[id]/page": "app/(dashboard)/dashboard/providers/[id]/page.js",
+  "/(dashboard)/dashboard/proxy-pools/page": "app/(dashboard)/dashboard/proxy-pools/page.js",
   "/(dashboard)/dashboard/providers/page": "app/(dashboard)/dashboard/providers/page.js",
-  "/(dashboard)/dashboard/proxy-pools/page": "app/(dashboard)/dashboard/proxy-pools/page.js"
+  "/(dashboard)/dashboard/providers/[id]/page": "app/(dashboard)/dashboard/providers/[id]/page.js"
 }

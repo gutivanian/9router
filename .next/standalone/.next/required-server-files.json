@@ -20,6 +20,7 @@
       "js"
     ],
     "instrumentationClientInject": [],
+    "instrumentationInject": [],
     "poweredByHeader": true,
     "compress": true,
     "images": {
@@ -105,7 +106,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "D:\\Dokumen\\Project\\9router-deploy-wt2",
+    "outputFileTracingRoot": "/home/gutivan/project/self/9router-deploy",
     "allowedDevOrigins": [
       "9router.gutivanian.my.id"
     ],
@@ -149,23 +150,29 @@
       }
     },
     "cacheHandlers": {},
+    "deprecated": {},
     "experimental": {
-      "appNewScrollHandler": true,
+      "agentUpgrade": "security",
+      "agentFeedback": false,
       "coldCacheBadge": false,
+      "collapseAdapterRoutes": true,
       "devValidationWorker": true,
       "useSkewCookie": false,
       "cssChunking": true,
       "multiZoneDraftMode": false,
       "appNavFailHandling": false,
+      "parallelRouteMetadata": false,
       "prerenderEarlyExit": true,
       "serverMinification": true,
       "linkNoTouchStart": false,
       "caseSensitiveRoutes": false,
       "cachedNavigations": false,
       "dynamicOnHover": false,
+      "reactBrowserBailout": true,
       "useOffline": false,
       "varyParams": true,
       "optimisticRouting": true,
+      "concurrentRouterQueue": false,
       "instrumentationClientRouterTransitionEvents": false,
       "prefetchInlining": {
         "maxSize": 2048,
@@ -178,13 +185,17 @@
       "proxyPrefetch": "flexible",
       "optimisticClientCache": true,
       "manualClientBasePath": false,
-      "cpus": 7,
+      "cpus": 15,
       "memoryBasedWorkersCount": false,
       "imgOptConcurrency": null,
       "imgOptOperationCache": null,
       "imgOptTimeoutInSeconds": 7,
       "imgOptMaxInputPixels": 268402689,
       "imgOptSequentialRead": null,
+      "imgOptMozjpeg": true,
+      "imgOptSafeMode": {
+        "nextImage": false
+      },
       "isrFlushToDisk": true,
       "workerThreads": false,
       "optimizeCss": false,
@@ -223,18 +234,27 @@
       "staticGenerationMinPagesPerWorker": 25,
       "transitionIndicator": false,
       "gestureTransition": false,
+      "hydrationChangeEvent": false,
+      "prepareNavigation": false,
       "inlineCss": false,
       "useCache": false,
+      "durableUseCacheEntries": true,
+      "useCacheStaticRootParamTracking": false,
       "globalNotFound": false,
+      "explicitParallelRouteChildren": true,
+      "strictRouteMatching": true,
       "browserDebugInfoInTerminal": "warn",
-      "lockDistDir": true,
+      "disableResumeDataCacheCompression": false,
       "proxyClientMaxBodySize": 134217728,
       "hideLogsAfterAbort": false,
       "mcpServer": true,
+      "exposeRuntimeErrorsToHMR": false,
       "turbopackFileSystemCacheForDev": true,
       "turbopackFileSystemCacheForBuild": true,
+      "turbopackStaleOutputMaxAge": 604800000,
       "turbopackInferModuleSideEffects": true,
       "turbopackPluginRuntimeStrategy": "childProcesses",
+      "turbopackSharedRuntime": true,
       "optimizePackageImports": [
         "@xyflow/react",
         "@dnd-kit/core",
@@ -318,6 +338,8 @@
         "react-icons/wi"
       ],
       "turbopackMemoryEvictionMode": "auto",
+      "turbopackGcOptions": {},
+      "turbopackMinifyBeforeChunking": true,
       "useCacheTimeout": 54,
       "instantInsights": {
         "validationLevel": "warning"
@@ -325,7 +347,7 @@
       "trustHostHeader": false,
       "isExperimentalCompile": false
     },
-    "htmlLimitedBots": "[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
+    "htmlLimitedBots": "[\\w-]-Google|Google-[\\w-]|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "serverExternalPackages": [
@@ -336,7 +358,7 @@
       "open"
     ],
     "turbopack": {
-      "root": "D:\\Dokumen\\Project\\9router-deploy-wt2"
+      "root": "/home/gutivan/project/self/9router-deploy"
     },
     "outputFileTracingExcludes": {
       "*": [
@@ -348,71 +370,34 @@
         "**/.claude/**/*"
       ]
     },
-    "repoRoot": "D:\\Dokumen\\Project\\9router-deploy-wt2",
+    "repoRoot": "/home/gutivan/project/self/9router-deploy",
     "distDirRoot": ".next",
-    "supportsImmutableAssets": false,
-    "_originalRewrites": {
-      "beforeFiles": [],
-      "afterFiles": [
-        {
-          "source": "/v1/v1/:path*",
-          "destination": "/api/v1/:path*"
-        },
-        {
-          "source": "/v1/v1",
-          "destination": "/api/v1"
-        },
-        {
-          "source": "/codex/:path*",
-          "destination": "/api/v1/responses"
-        },
-        {
-          "source": "/responses",
-          "destination": "/api/v1/responses"
-        },
-        {
-          "source": "/v1beta/:path*",
-          "destination": "/api/v1beta/:path*"
-        },
-        {
-          "source": "/v1beta",
-          "destination": "/api/v1beta"
-        },
-        {
-          "source": "/v1/:path*",
-          "destination": "/api/v1/:path*"
-        },
-        {
-          "source": "/v1",
-          "destination": "/api/v1"
-        }
-      ],
-      "fallback": []
-    }
+    "supportsImmutableAssets": false
   },
-  "appDir": "D:\\Dokumen\\Project\\9router-deploy-wt2",
+  "appDir": "/home/gutivan/project/self/9router-deploy",
   "relativeAppDir": "",
   "files": [
-    ".next\\package.json",
-    ".next\\routes-manifest.json",
-    ".next\\server\\pages-manifest.json",
-    ".next\\build-manifest.json",
-    ".next\\prerender-manifest.json",
-    ".next\\server\\functions-config-manifest.json",
-    ".next\\server\\middleware-manifest.json",
-    ".next\\server\\middleware-build-manifest.js",
-    ".next\\server\\middleware-react-loadable-manifest.js",
-    ".next\\react-loadable-manifest.json",
-    ".next\\server\\app-paths-manifest.json",
-    ".next\\app-path-routes-manifest.json",
-    ".next\\server\\server-reference-manifest.js",
-    ".next\\server\\server-reference-manifest.json",
-    ".next\\server\\prefetch-hints.json",
-    ".next\\BUILD_ID",
-    ".next\\server\\next-font-manifest.js",
-    ".next\\server\\next-font-manifest.json",
-    ".next\\required-server-files.json",
-    ".next\\server\\instrumentation.js"
+    ".next/package.json",
+    ".next/routes-manifest.json",
+    ".next/server/pages-manifest.json",
+    ".next/build-manifest.json",
+    ".next/prerender-manifest.json",
+    ".next/server/preview-props.json",
+    ".next/server/functions-config-manifest.json",
+    ".next/server/middleware-manifest.json",
+    ".next/server/middleware-build-manifest.js",
+    ".next/server/middleware-react-loadable-manifest.js",
+    ".next/react-loadable-manifest.json",
+    ".next/server/app-paths-manifest.json",
+    ".next/app-path-routes-manifest.json",
+    ".next/server/server-reference-manifest.js",
+    ".next/server/server-reference-manifest.json",
+    ".next/server/prefetch-hints.json",
+    ".next/BUILD_ID",
+    ".next/server/next-font-manifest.js",
+    ".next/server/next-font-manifest.json",
+    ".next/required-server-files.json",
+    ".next/server/instrumentation.js"
   ],
   "ignore": []
 }

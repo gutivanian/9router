@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/combos/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/442763b1059318413c81e33ed3a319a47cbbf85b00134a3cb56a72d3c12fab1e/$/dashboard/combos",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/combos/page"
+    },
+    "isFallback": false
   }
 }

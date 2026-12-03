@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/mitm/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/27904106288ed1957b86ce24c7b5ee7a1f085f2b1137243818e51ef6db30477b/$/dashboard/mitm",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/mitm/page"
+    },
+    "isFallback": false
   }
 }

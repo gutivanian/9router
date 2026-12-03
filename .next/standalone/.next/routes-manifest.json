@@ -456,6 +456,12 @@
       "namedRegex": "^/api/combos(?:/)?$"
     },
     {
+      "page": "/api/connections/dead",
+      "regex": "^/api/connections/dead(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/connections/dead(?:/)?$"
+    },
+    {
       "page": "/api/headroom/extras",
       "regex": "^/api/headroom/extras(?:/)?$",
       "routeKeys": {},

@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/landing/__PAGE__"
   ],
   "prefetchHints": {
@@ -22,5 +21,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/980f7012bf9f50efa67c0be27137780c4c4ced4179caa401960ac9ff755c8bd4/$/landing",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/landing/page"
+    },
+    "isFallback": false
   }
 }

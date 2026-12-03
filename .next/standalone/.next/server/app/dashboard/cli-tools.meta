@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/cli-tools/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/33584f3c6a62943f56c883dc2b73241dfadec3f36f87476af899e5a7d4ea5bf0/$/dashboard/cli-tools",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/cli-tools/page"
+    },
+    "isFallback": false
   }
 }

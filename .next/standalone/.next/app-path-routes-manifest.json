@@ -31,6 +31,7 @@
   "/api/cli-tools/openclaw-settings/route": "/api/cli-tools/openclaw-settings",
   "/api/cli-tools/opencode-settings/route": "/api/cli-tools/opencode-settings",
   "/api/combos/[id]/route": "/api/combos/[id]",
+  "/api/connections/dead/route": "/api/connections/dead",
   "/api/health/route": "/api/health",
   "/api/init/route": "/api/init",
   "/api/keys/[id]/route": "/api/keys/[id]",
@@ -183,7 +184,7 @@
   "/(dashboard)/dashboard/usage/page": "/dashboard/usage",
   "/(dashboard)/dashboard/console-log/page": "/dashboard/console-log",
   "/(dashboard)/dashboard/profile/page": "/dashboard/profile",
-  "/(dashboard)/dashboard/providers/[id]/page": "/dashboard/providers/[id]",
+  "/(dashboard)/dashboard/proxy-pools/page": "/dashboard/proxy-pools",
   "/(dashboard)/dashboard/providers/page": "/dashboard/providers",
-  "/(dashboard)/dashboard/proxy-pools/page": "/dashboard/proxy-pools"
+  "/(dashboard)/dashboard/providers/[id]/page": "/dashboard/providers/[id]"
 }

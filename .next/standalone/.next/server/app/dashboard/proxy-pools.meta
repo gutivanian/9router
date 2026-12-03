@@ -6,7 +6,6 @@
   },
   "segmentPaths": [
     "/_tree",
-    "/_full",
     "/!KGRhc2hib2FyZCk/dashboard/proxy-pools/__PAGE__"
   ],
   "prefetchHints": {
@@ -32,5 +31,13 @@
         }
       }
     }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bcd41d4b7c8a856de13c3cced2a59d12e6e39035611190153b154aab947454c9/$/dashboard/proxy-pools",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/(dashboard)/dashboard/proxy-pools/page"
+    },
+    "isFallback": false
   }
 }
