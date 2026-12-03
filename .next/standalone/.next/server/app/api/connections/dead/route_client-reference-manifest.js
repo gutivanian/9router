@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/connections/dead/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/home/gutivan/project/self/9router-deploy/src/app/api/connections/dead/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};
